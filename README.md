@@ -1,6 +1,8 @@
 # 유린의 18평 & 데일리룩 — 잡지형 룩북 (GitHub Pages 배포용)
 
-- **상태**: 로컬 제작·검수 완료 (배포 0건 — GitHub 연결 전)
+- **상태**: 배포·라이브 검증 완료 (2026-12-30) — GitHub Pages 라이브
+- **라이브 URL**: https://ishild21.github.io/yurin-lookbook/
+- **리포**: https://github.com/ishild21/yurin-lookbook (public, `main` + `gh-pages` 동일 내용, Pages source = `gh-pages` /)
 - **경로**: `downloads/yurin_lookbook_site/`
 - **성격**: 정적 1페이지(HTML + CSS + JS 인라인 + 이미지). 빌드 도구·서버 불필요, `index.html` 하나와 `assets/` 폴더만 있으면 그대로 GitHub Pages에 올라감.
 
