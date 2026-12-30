@@ -10,7 +10,7 @@
 
 | 파일 | 설명 | 규격 |
 |---|---|---|
-| `index.html` | 룩북 본문 (헤더·카테고리 탭·카드 3세트·푸터, CSS/JS 인라인) | — |
+| `index.html` | 룩북 본문 (헤더·카테고리 탭 · 카드 4세트 · 푸터, CSS/JS 인라인) | — |
 | `assets/avatar.jpg` | 헤더 원형 프로필 썸네일 (홈카페 커버 얼굴 크롭) | 720×720, JPG q82 |
 | `assets/cafe_cover.jpg` | 01 카페룩 커버 | 720×900, JPG q82 |
 | `assets/cafe_detail.jpg` | 01 카페룩 디테일 | 720×900, JPG q82 |
@@ -18,18 +18,20 @@
 | `assets/homecafe_detail.jpg` | 02 집순이 디테일 (거실 풀샷) | 720×900, JPG q82 |
 | `assets/home_cover.jpg` | 03 홈트 커버 (거울 셀카) | 720×900, JPG q82 |
 | `assets/home_detail.jpg` | 03 홈트 디테일 | 720×900, JPG q82 |
+| `assets/living_furniture.jpg` | 04 가구 — 18평 거실(무빙 스탠드 TV·2인 소파·원형 테이블) | 720×900, JPG q82 |
+| `assets/bedroom_furniture.jpg` | 04 가구 — 18평 침실(저상형 원목 침대 프레임) | 720×405, JPG q82 |
 | `README.md` | 이 문서 | — |
 
-- 원본: `downloads/yurin_looks/outdoor_cafe_1230_cloudy/`, `homecafe_stage2_1230/`, `hometraining_2pack_1230/` 의 1080×1350 PNG → 720px 폭 LANCZOS 리사이즈 → `quality=82, optimize, progressive` JPG.
-- 전체 assets 용량: 약 **730 KB** (7개 파일, 전부 720px 폭 JPG q82). 첫 화면 로딩분(avatar + cafe_cover + HTML)은 약 210 KB.
+- 원본: `downloads/yurin_looks/outdoor_cafe_1230_cloudy/`, `homecafe_stage2_1230/`, `hometraining_2pack_1230/` 의 1080×1350 PNG → 720px 폭 LANCZOS 리사이즈 → `quality=82, optimize, progressive` JPG. 가구 2장은 `homecafe_stage2_1230/03_ig_living_wide.png`(1080×1350 → 720×900)와 `yurin_home_18py_bedroom_v4.png`(1344×756 → 720×405).
+- 전체 assets 용량: 약 **828 KB** (9개 파일, 전부 720px 폭 JPG q82). 첫 화면 로딩분(avatar + cafe_cover + HTML)은 약 220 KB(가구 2장은 `loading="lazy"`).
 
 ## 디자인 사양
 
 - **팔레트**: 웜 크림 `#F8F5F0` · 아이보리 카드 `#FFFFFF` · 차콜 텍스트 `#22201D` · 세이지/토프 서브 `#7A7268`
 - **폰트**: Pretendard Variable (jsDelivr CDN) → 실패 시 `-apple-system / Apple SD Gothic Neo / Noto Sans KR / Malgun Gothic` 폴백
 - **레이아웃**: 모바일 390px 최우선 단일 컬럼(최대 480px), 데스크톱은 중앙 정렬 + 페이지 섀도
-- **카테고리 탭**: `전체 · 카페룩 · 집순이 · 홈트` — 카드 3장을 DOM에 미리 렌더 후 `hidden` 토글만 하므로 전환 시 깜빡임/재로딩 0. 탭바는 상단 sticky. JS 꺼져도 전체 3장이 그대로 보임.
-- **카드 구성**: `SHOP THE LOOK · 0N` + 카테고리 칩 → 제목 → 한 줄 소개 → 화보 2장(커버 + 디테일, 각 720×900) → 아이템 목록(상품명 + 색상 + `AF6582979` 버튼) → 가격 안내 문구
+- **카테고리 탭**: `전체 · 카페룩 · 집순이 · 홈트 · 가구` (5개 알약, 390px에서 1줄 · 가로 넘침 0, `gap:6px` / 좌우 패딩 16px / `font-size:13px`) — 카드 4장을 DOM에 미리 렌더 후 `hidden` 토글만 하므로 전환 시 깜빡임/재로딩 0. 탭바는 상단 sticky. JS 꺼져도 전체 4장이 그대로 보임.
+- **카드 구성**: `SHOP THE LOOK · 0N` + 카테고리 칩 → 제목 → 한 줄 소개 → 화보 2장(커버 + 디테일) → 아이템 목록(상품명 + 색상 + `쿠팡 보기 →` 버튼) → 가격 안내 문구
 
 ## 상품·제휴 링크 (전부 `lptag AF6582979`, `target="_blank" rel="noopener noreferrer nofollow"`)
 
@@ -42,15 +44,19 @@
 | 02 집순이 | ITEM 3 | 곰돌이 뭉툭 머그컵 세트 (1세트) | https://link.coupang.com/a/jTyUez7wmi |
 | 03 홈트 | ITEM 1 | 데이로리 스판덱스 오버핏 긴팔 (그레이) | https://link.coupang.com/a/jTgDcu8bBs |
 | 03 홈트 | ITEM 2 | 에이플심플 여성 기모 조거팬츠 (블랙) | https://link.coupang.com/a/jTgAsQlf3s |
+| 04 가구 | ITEM 1 | 위드라이프 구글 32인치 무빙라이프 (삼탠바이미류) | https://link.coupang.com/a/jTE9d6bPS8 |
+| 04 가구 | ITEM 2 | 퍼리든 몽듀 패브릭 2인 소파 + 쿠션 + 스툴 (아이보리) | https://link.coupang.com/a/jTFbKKOHa8 |
+| 04 가구 | ITEM 3 | 우드레이 소노 원형 원목 테이블 (화이트+우드) | https://link.coupang.com/a/jTFd6qrBPU |
+| 04 가구 | ITEM 4 | 저상형 접이식 원목 침대 깔판 프레임 (슈퍼싱글) | https://link.coupang.com/a/jTFgo7zfWK |
 
-- 모든 상품 버튼 라벨은 `쿠팡 보기 →` 로 표기(제휴 추적은 링크의 `lptag AF6582979`로 처리 — 버튼 라벨에 코드 노출 0건). `aria-label`에 상품명·"쿠팡에서 보기 (새 창)" 포함.
+- 모든 상품 버튼 라벨은 `쿠팡 보기 →` 로 표기(제휴 추적은 링크의 `lptag AF6582979`로 처리 — 페이지 본문에 코드 노출 0건). `aria-label`에 상품명·"쿠팡에서 보기 (새 창)" 포함.
 
 ## 규칙 준수 체크
 
 - 원화 가격 숫자 단정 **0건** — 가격 안내는 `"할인가는 수시 변동·조기 종료될 수 있어요"` + `"쿠팡 상품 페이지에서 확인하세요"`로만 처리
 - 가짜 체험기 **0건** — 사용 후기·후기 체험 표현 없음(코디 설명·상품명만)
 - 고양이 **0** — 이미지·문구 모두
-- 외부 링크 7개 전부 `target="_blank" rel="noopener noreferrer nofollow"`
+- 외부 링크 11개 전부 `target="_blank" rel="noopener noreferrer nofollow"`
 - 대가성 고지: 헤더 + 푸터 + 카드 하단에 쿠팡 파트너스 문구
 - `AI 가상인물` 배지(헤더) + 푸터 `AI 가상인물 고지`
 - 푸터 `© 유린의 18평 & 데일리룩 (@hotsell2026)`
