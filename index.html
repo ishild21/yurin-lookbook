@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>유린의 18평 &amp; 데일리룩</title>
+<meta name="description" content="18평 집에서 보내는 유린의 겨울 룩북 — 흐린 날 서울 카페룩, 18평 거실 겨울 집순이 3종, 집에서 입는 겨울 홈트 2종. AI 가상인물 유린이 고른 데일리룩을 한 페이지에.">
+<meta name="theme-color" content="#F8F5F0">
+<meta name="robots" content="index,follow">
+<meta name="author" content="유린 (@hotsell2026)">
+
+<!-- OpenGraph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="유린의 18평 &amp; 데일리룩">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://ishild21.github.io/yurin-lookbook/">
+<meta property="og:title" content="유린의 18평 &amp; 데일리룩">
+<meta property="og:description" content="흐린 날 서울 카페룩 · 18평 거실 겨울 집순이 3종 · 집에서 입는 겨울 홈트 2종 — 유린의 겨울 룩북.">
+<meta property="og:image" content="https://ishild21.github.io/yurin-lookbook/assets/cafe_cover.jpg">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="흐린 날 서울 카페 창가에서 아이스라떼를 든 아이보리 크롭 뽀글이 차림의 유린">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="유린의 18평 &amp; 데일리룩">
+<meta name="twitter:description" content="흐린 날 서울 카페룩 · 18평 거실 겨울 집순이 3종 · 집에서 입는 겨울 홈트 2종 — 유린의 겨울 룩북.">
+<meta name="twitter:image" content="https://ishild21.github.io/yurin-lookbook/assets/cafe_cover.jpg">
+
+<!-- Pretendard (CDN) — 실패 시 시스템 한글 폰트로 자동 대체 -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<style>
+  :root{
+    --cream:#F8F5F0;
+    --paper:#FFFFFF;
+    --ink:#22201D;
+    --sub:#7A7268;
+    --line:rgba(34,32,29,.10);
+    --line-soft:rgba(34,32,29,.06);
+    --tint:rgba(122,114,104,.09);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{
+    margin:0;
+    background:#E9E4DB;
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
+    font-size:15px;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit}
+  [hidden]{display:none !important}
+
+  .page{
+    position:relative;
+    max-width:480px;
+    margin:0 auto;
+    min-height:100vh;
+    background:var(--cream);
+    padding-bottom:36px;
+  }
+  @media (min-width:520px){
+    body{padding:28px 0}
+    .page{border-radius:28px;box-shadow:0 30px 70px -40px rgba(34,32,29,.45)}
+  }
+
+  /* ── Masthead ── */
+  .masthead{padding:22px 20px 14px}
+  .masthead__kicker{
+    display:flex;justify-content:space-between;align-items:center;
+    margin-bottom:14px;
+    font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--sub);
+  }
+  .masthead__profile{display:flex;align-items:center;gap:13px}
+  .masthead__avatar{
+    flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;
+    border:2px solid var(--paper);
+    box-shadow:0 0 0 1px var(--line),0 8px 18px -10px rgba(34,32,29,.45);
+    background:#EDE8E0;
+  }
+  .masthead__id{min-width:0}
+  .masthead__title{
+    margin:0;
+    font-size:21px;font-weight:800;letter-spacing:-0.035em;line-height:1.25;
+    word-break:keep-all;
+  }
+  .masthead__meta{display:flex;align-items:center;gap:8px;margin-top:5px;flex-wrap:wrap}
+  .masthead__handle{font-size:12.5px;font-weight:500;letter-spacing:0;color:var(--sub)}
+  .badge-ai{
+    display:inline-flex;align-items:center;
+    font-size:10.5px;font-weight:700;letter-spacing:-0.01em;line-height:1.4;
+    color:var(--sub);background:rgba(255,255,255,.7);
+    border:1px solid rgba(122,114,104,.42);
+    border-radius:999px;padding:2px 8px;
+  }
+  .disclosure{
+    margin:16px 0 0;padding:10px 12px;
+    font-size:11px;line-height:1.65;letter-spacing:-0.005em;color:var(--sub);
+    background:var(--tint);border-radius:12px;
+    word-break:keep-all;
+  }
+
+  /* ── Category tabs ── */
+  .tabs{
+    position:sticky;top:0;z-index:30;
+    display:flex;gap:8px;
+    padding:10px 20px 12px;
+    background:rgba(248,245,240,.93);
+    -webkit-backdrop-filter:saturate(1.4) blur(12px);
+    backdrop-filter:saturate(1.4) blur(12px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .tab{
+    flex:1 1 0;
+    appearance:none;-webkit-appearance:none;
+    height:38px;padding:0 10px;
+    border:1px solid rgba(34,32,29,.16);
+    border-radius:999px;
+    background:transparent;
+    color:var(--sub);
+    font-size:13.5px;font-weight:650;letter-spacing:-0.01em;
+    white-space:nowrap;cursor:pointer;
+    transition:background-color .15s ease,color .15s ease,border-color .15s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .tab.is-active{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+  .tab:focus-visible{outline:2px solid var(--sub);outline-offset:2px}
+  @media (hover:hover){
+    .tab:not(.is-active):hover{background:rgba(34,32,29,.05);color:var(--ink)}
+  }
+
+  /* ── Look cards ── */
+  .looks{display:flex;flex-direction:column;gap:24px;padding:16px 16px 0}
+  .look{
+    background:var(--paper);
+    border:1px solid var(--line-soft);
+    border-radius:22px;
+    padding:16px 14px 14px;
+    box-shadow:0 1px 1px rgba(34,32,29,.03),0 20px 44px -32px rgba(34,32,29,.4);
+  }
+  .look__head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+  .look__eyebrow{font-size:10.5px;font-weight:700;letter-spacing:.16em;color:var(--sub)}
+  .look__cat{
+    font-size:10.5px;font-weight:700;color:var(--sub);
+    background:var(--tint);border-radius:999px;padding:3px 9px;white-space:nowrap;
+  }
+  .look__title{
+    margin:0;
+    font-size:23px;font-weight:800;letter-spacing:-0.04em;line-height:1.3;
+    word-break:keep-all;
+  }
+  .look__emoji{font-size:21px;margin-right:2px;vertical-align:-1px}
+  .look__deck{
+    margin:6px 0 14px;
+    font-size:13px;line-height:1.55;color:var(--sub);word-break:keep-all;
+  }
+
+  .shot{margin:0}
+  .shot + .shot{margin-top:8px}
+  .shot img{width:100%;border-radius:14px;background:#EDE8E0}
+  .shot figcaption{
+    display:flex;gap:8px;align-items:baseline;
+    margin-top:7px;padding:0 2px;
+    font-size:11px;letter-spacing:.01em;color:var(--sub);
+  }
+  .shot figcaption span{font-weight:700;letter-spacing:.08em;color:var(--ink)}
+
+  /* ── Items ── */
+  .items{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+  .items__title{
+    display:flex;align-items:center;gap:6px;
+    margin:0 0 9px;
+    font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--sub);
+  }
+  .items__count{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:18px;height:18px;padding:0 5px;border-radius:999px;
+    background:var(--tint);color:var(--sub);font-size:10.5px;letter-spacing:0;
+  }
+  .item{
+    display:flex;align-items:center;gap:10px;
+    padding:11px 10px 11px 12px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:#FCFBF8;
+    transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .item + .item{margin-top:8px}
+  .item__info{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+  .item__meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .item__code{
+    display:inline-block;padding:1px 6px;border-radius:5px;
+    background:var(--ink);color:var(--cream);
+    font-size:10px;font-weight:700;letter-spacing:.06em;line-height:1.5;
+  }
+  .item__color{font-size:11px;font-weight:600;color:var(--sub)}
+  .item__name{font-size:14.5px;font-weight:700;letter-spacing:-0.02em;line-height:1.35;word-break:keep-all}
+  .item__btn{
+    flex:none;
+    display:inline-flex;align-items:center;gap:4px;
+    padding:9px 11px;border-radius:999px;
+    background:var(--ink);color:var(--cream);
+    font-size:11px;font-weight:700;letter-spacing:.02em;white-space:nowrap;
+  }
+  .item__btn .arrow{font-size:11px;line-height:1}
+  .item:focus-visible{outline:2px solid var(--sub);outline-offset:2px}
+  @media (hover:hover){
+    .item:hover{border-color:rgba(34,32,29,.35);box-shadow:0 10px 20px -14px rgba(34,32,29,.5);transform:translateY(-1px)}
+  }
+  .item:active{transform:scale(.995)}
+
+  .look__note{
+    margin:12px 2px 0;
+    font-size:11px;line-height:1.6;color:var(--sub);word-break:keep-all;
+  }
+
+  /* ── Footer ── */
+  .site-footer{margin:34px 16px 0;padding:20px 4px 0;border-top:1px solid var(--line)}
+  .site-footer__title{margin:0 0 8px;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--sub)}
+  .site-footer__text{margin:0 0 10px;font-size:11.5px;line-height:1.7;color:var(--sub);word-break:keep-all}
+  .site-footer__copy{margin:18px 0 0;font-size:11px;letter-spacing:.01em;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="masthead__kicker">
+      <span>YURIN LOOKBOOK</span>
+      <span>WINTER · 2026</span>
+    </div>
+    <div class="masthead__profile">
+      <img class="masthead__avatar" src="assets/avatar.jpg" width="720" height="720" alt="유린 프로필 이미지">
+      <div class="masthead__id">
+        <h1 class="masthead__title">유린의 18평 &amp; 데일리룩</h1>
+        <div class="masthead__meta">
+          <span class="masthead__handle">@hotsell2026</span>
+          <span class="badge-ai">AI 가상인물</span>
+        </div>
+      </div>
+    </div>
+    <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. · 할인가는 수시 변동·조기 종료될 수 있어요.</p>
+  </header>
+
+  <nav class="tabs" aria-label="룩북 카테고리">
+    <button type="button" class="tab is-active" data-filter="all" aria-pressed="true">전체</button>
+    <button type="button" class="tab" data-filter="cafe" aria-pressed="false">카페룩</button>
+    <button type="button" class="tab" data-filter="homecafe" aria-pressed="false">집순이</button>
+    <button type="button" class="tab" data-filter="homefit" aria-pressed="false">홈트</button>
+  </nav>
+
+  <main class="looks">
+
+    <!-- 01 · 카페룩 -->
+    <article class="look" data-category="cafe" aria-labelledby="look-cafe">
+      <div class="look__head">
+        <span class="look__eyebrow">SHOP THE LOOK · 01</span>
+        <span class="look__cat">카페룩</span>
+      </div>
+      <h2 class="look__title" id="look-cafe"><span class="look__emoji" aria-hidden="true">☁️</span>흐린 날 서울 카페룩</h2>
+      <p class="look__deck">아이보리 크롭 뽀글이 후리스에 블랙 부츠컷 레깅스 — 흐린 서울, 창가 자리에서 완성하는 겨울 카페룩.</p>
+
+      <figure class="shot">
+        <img src="assets/cafe_cover.jpg" width="720" height="900" alt="흐린 날 서울 카페 창가에서 아이스라떼를 든 아이보리 크롭 뽀글이 차림의 유린" loading="eager" fetchpriority="high" decoding="async">
+        <figcaption><span>01</span>COVER — 창가 자리, 얼죽아</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/cafe_detail.jpg" width="720" height="900" alt="카페 입구 보도블록 위, 아이보리 크롭 뽀글이와 블랙 부츠컷 레깅스 차림의 뒷모습" loading="lazy" decoding="async">
+        <figcaption><span>02</span>DETAIL — 뽀글이 + 부츠컷 핏</figcaption>
+      </figure>
+
+      <div class="items">
+        <h3 class="items__title">이 룩의 아이템 <span class="items__count">2</span></h3>
+        <a class="item" href="https://link.coupang.com/a/jQvlnkg2ay" target="_blank" rel="noopener noreferrer nofollow" aria-label="피어니스트 크롭 뽀글이 후리스 아이보리 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">A06</span><span class="item__color">아이보리</span></span>
+            <span class="item__name">피어니스트 크롭 뽀글이 후리스</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jQs6RCq8xE" target="_blank" rel="noopener noreferrer nofollow" aria-label="유어오브제 여성 부츠컷 레깅스 블랙 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">A01</span><span class="item__color">블랙</span></span>
+            <span class="item__name">유어오브제 여성 부츠컷 레깅스</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+      <p class="look__note">가격·옵션·배송은 쿠팡 상품 페이지에서 확인하세요. 할인가는 수시 변동·조기 종료될 수 있어요.</p>
+    </article>
+
+    <!-- 02 · 집순이 -->
+    <article class="look" data-category="homecafe" aria-labelledby="look-homecafe">
+      <div class="look__head">
+        <span class="look__eyebrow">SHOP THE LOOK · 02</span>
+        <span class="look__cat">집순이</span>
+      </div>
+      <h2 class="look__title" id="look-homecafe"><span class="look__emoji" aria-hidden="true">🌙</span>18평 거실 겨울 집순이 3종</h2>
+      <p class="look__deck">극세사 담요 · 린넨갓 무드등 · 곰돌이 머그컵. 18평 거실을 겨울 저녁 홈카페로 채우는 3종.</p>
+
+      <figure class="shot">
+        <img src="assets/homecafe_cover.jpg" width="720" height="900" alt="블루아워 거실 소파에서 체크 극세사 담요를 두르고 앉아 있는 모습" loading="lazy" decoding="async">
+        <figcaption><span>01</span>COVER — 소파와 체크 담요, 무드등</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/homecafe_detail.jpg" width="720" height="900" alt="무드등을 켠 18평 거실 풀샷 — 소파, 원목 테이블, 흰색 이동형 TV" loading="lazy" decoding="async">
+        <figcaption><span>02</span>DETAIL — 18평 거실 풀샷</figcaption>
+      </figure>
+
+      <div class="items">
+        <h3 class="items__title">이 룩의 아이템 <span class="items__count">3</span></h3>
+        <a class="item" href="https://link.coupang.com/a/jSxkCdRGP6" target="_blank" rel="noopener noreferrer nofollow" aria-label="YOUPAN 도톰한 극세사 담요 아이보리 체크 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">ITEM 1</span><span class="item__color">아이보리 체크</span></span>
+            <span class="item__name">YOUPAN 도톰한 극세사 담요</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jTyQLpGiDk" target="_blank" rel="noopener noreferrer nofollow" aria-label="IRENE 우드 테이블 스탠드 무드등 린넨갓 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">ITEM 2</span><span class="item__color">린넨갓</span></span>
+            <span class="item__name">IRENE 우드 테이블 스탠드 무드등</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jTyUez7wmi" target="_blank" rel="noopener noreferrer nofollow" aria-label="곰돌이 뭉툭 머그컵 세트 1세트 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">ITEM 3</span><span class="item__color">1세트</span></span>
+            <span class="item__name">곰돌이 뭉툭 머그컵 세트</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+      <p class="look__note">가격·옵션·배송은 쿠팡 상품 페이지에서 확인하세요. 할인가는 수시 변동·조기 종료될 수 있어요.</p>
+    </article>
+
+    <!-- 03 · 홈트 -->
+    <article class="look" data-category="homefit" aria-labelledby="look-homefit">
+      <div class="look__head">
+        <span class="look__eyebrow">SHOP THE LOOK · 03</span>
+        <span class="look__cat">홈트</span>
+      </div>
+      <h2 class="look__title" id="look-homefit"><span class="look__emoji" aria-hidden="true">🧘‍♀️</span>집에서 입는 겨울 홈트 2종</h2>
+      <p class="look__deck">그레이 오버핏 긴팔에 블랙 기모 조거팬츠 — 집에서 입기 편한 겨울 홈트룩.</p>
+
+      <figure class="shot">
+        <img src="assets/home_cover.jpg" width="720" height="900" alt="거실 전신 거울에 비친 그레이 오버핏 긴팔과 블랙 기모 조거팬츠 차림" loading="lazy" decoding="async">
+        <figcaption><span>01</span>COVER — 거울 셀카, 전신 핏</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/home_detail.jpg" width="720" height="900" alt="침대 가장자리에 앉아 기모 조거팬츠 허리 밴딩을 잡은 그레이 긴팔 차림" loading="lazy" decoding="async">
+        <figcaption><span>02</span>DETAIL — 긴팔 + 기모 조거 디테일</figcaption>
+      </figure>
+
+      <div class="items">
+        <h3 class="items__title">이 룩의 아이템 <span class="items__count">2</span></h3>
+        <a class="item" href="https://link.coupang.com/a/jTgDcu8bBs" target="_blank" rel="noopener noreferrer nofollow" aria-label="데이로리 스판덱스 오버핏 긴팔 그레이 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">ITEM 1</span><span class="item__color">그레이</span></span>
+            <span class="item__name">데이로리 스판덱스 오버핏 긴팔</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jTgAsQlf3s" target="_blank" rel="noopener noreferrer nofollow" aria-label="에이플심플 여성 기모 조거팬츠 블랙 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">ITEM 2</span><span class="item__color">블랙</span></span>
+            <span class="item__name">에이플심플 여성 기모 조거팬츠</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+      <p class="look__note">가격·옵션·배송은 쿠팡 상품 페이지에서 확인하세요. 할인가는 수시 변동·조기 종료될 수 있어요.</p>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__title">NOTICE</p>
+    <p class="site-footer__text"><strong>AI 가상인물 고지</strong> — 유린은 AI로 생성된 가상 인물입니다. 이 페이지의 모든 화보 이미지는 AI로 생성된 이미지이며 실제 인물이 아닙니다.</p>
+    <p class="site-footer__text">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 상품 가격·옵션·배송 정보는 쿠팡 상품 페이지에서 확인하세요. 할인가는 수시 변동·조기 종료될 수 있어요.</p>
+    <p class="site-footer__copy">© 유린의 18평 &amp; 데일리룩 (@hotsell2026)</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.look'));
+
+  function apply(filter) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-filter') === filter;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    cards.forEach(function (card) {
+      card.hidden = !(filter === 'all' || card.getAttribute('data-category') === filter);
+    });
+  }
+
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      apply(t.getAttribute('data-filter'));
+    });
+  });
+})();
+</script>
+</body>
+</html>
