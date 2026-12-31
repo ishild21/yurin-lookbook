@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>유린의 18평 &amp; 데일리룩</title>
-<meta name="description" content="18평 집에서 보내는 유린의 겨울 룩북 — 흐린 날 서울 카페룩, 18평 거실 겨울 집순이 3종, 집에서 입는 겨울 홈트 2종, 그리고 18평 쇼룸 가구 4종. AI 가상인물 유린이 고른 데일리룩과 쇼룸을 한 페이지에.">
+<meta name="description" content="유린의 겨울 룩북 — 미쏘 롱코트부터 가방·주얼리까지 7종 겨울 출근길 풀 코디(208,350원), 흐린 날 서울 카페룩, 18평 거실 겨울 집순이 3종, 집에서 입는 겨울 홈트 2종, 18평 쇼룸 가구 4종. AI 가상인물 유린이 고른 데일리룩과 쇼룸을 한 페이지에.">
 <meta name="theme-color" content="#F8F5F0">
 <meta name="robots" content="index,follow">
 <meta name="author" content="유린 (@hotsell2026)">
@@ -15,15 +15,15 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://ishild21.github.io/yurin-lookbook/">
 <meta property="og:title" content="유린의 18평 &amp; 데일리룩">
-<meta property="og:description" content="흐린 날 서울 카페룩 · 18평 거실 겨울 집순이 3종 · 집에서 입는 겨울 홈트 2종 · 18평 쇼룸 가구 4종 — 유린의 겨울 룩북.">
-<meta property="og:image" content="https://ishild21.github.io/yurin-lookbook/assets/cafe_cover.jpg">
+<meta property="og:description" content="미쏘 7종 겨울 출근길 풀 코디 208,350원 · 흐린 날 서울 카페룩 · 18평 거실 겨울 집순이 3종 · 집에서 입는 겨울 홈트 2종 · 18평 쇼룸 가구 4종 — 유린의 겨울 룩북.">
+<meta property="og:image" content="https://ishild21.github.io/yurin-lookbook/assets/mixxo_cover.jpg">
 <meta property="og:image:width" content="720">
 <meta property="og:image:height" content="900">
-<meta property="og:image:alt" content="흐린 날 서울 카페 창가에서 아이스라떼를 든 아이보리 크롭 뽀글이 차림의 유린">
+<meta property="og:image:alt" content="겨울 출근길 차콜 롱코트에 블랙 터틀넥·와이드 슬랙스·앵클부츠·토트백을 든 유린의 풀 코디 전신샷">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="유린의 18평 &amp; 데일리룩">
-<meta name="twitter:description" content="흐린 날 서울 카페룩 · 18평 거실 겨울 집순이 3종 · 집에서 입는 겨울 홈트 2종 · 18평 쇼룸 가구 4종 — 유린의 겨울 룩북.">
-<meta name="twitter:image" content="https://ishild21.github.io/yurin-lookbook/assets/cafe_cover.jpg">
+<meta name="twitter:description" content="미쏘 7종 겨울 출근길 풀 코디 208,350원 · 흐린 날 서울 카페룩 · 18평 거실 겨울 집순이 3종 · 집에서 입는 겨울 홈트 2종 · 18평 쇼룸 가구 4종 — 유린의 겨울 룩북.">
+<meta name="twitter:image" content="https://ishild21.github.io/yurin-lookbook/assets/mixxo_cover.jpg">
 
 <!-- Pretendard (CDN) — 실패 시 시스템 한글 폰트로 자동 대체 -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -134,6 +134,10 @@
   @media (hover:hover){
     .tab:not(.is-active):hover{background:rgba(34,32,29,.05);color:var(--ink)}
   }
+  @media (max-width:420px){
+    .tabs{gap:4px;padding-left:12px;padding-right:12px}
+    .tab{font-size:12px;padding:0 2px}
+  }
 
   /* ── Look cards ── */
   .looks{display:flex;flex-direction:column;gap:24px;padding:16px 16px 0}
@@ -160,6 +164,13 @@
     margin:6px 0 14px;
     font-size:13px;line-height:1.55;color:var(--sub);word-break:keep-all;
   }
+  .look__total{
+    display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:6px;
+    margin:-6px 0 14px;padding:6px 12px;border-radius:999px;
+    background:var(--ink);color:var(--cream);
+    font-size:12px;font-weight:700;letter-spacing:-0.01em;
+  }
+  .look__total span{font-size:10.5px;font-weight:500;color:rgba(248,245,240,.72);letter-spacing:0}
 
   .shot{margin:0}
   .shot + .shot{margin-top:8px}
@@ -202,6 +213,7 @@
   }
   .item__color{font-size:11px;font-weight:600;color:var(--sub)}
   .item__name{font-size:14.5px;font-weight:700;letter-spacing:-0.02em;line-height:1.35;word-break:keep-all}
+  .item__price{font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-0.01em}
   .item__btn{
     flex:none;
     display:inline-flex;align-items:center;gap:4px;
@@ -251,6 +263,7 @@
 
   <nav class="tabs" aria-label="룩북 카테고리">
     <button type="button" class="tab is-active" data-filter="all" aria-pressed="true">전체</button>
+    <button type="button" class="tab" data-filter="office" aria-pressed="false">출근룩</button>
     <button type="button" class="tab" data-filter="cafe" aria-pressed="false">카페룩</button>
     <button type="button" class="tab" data-filter="homecafe" aria-pressed="false">집순이</button>
     <button type="button" class="tab" data-filter="homefit" aria-pressed="false">홈트</button>
@@ -259,17 +272,102 @@
 
   <main class="looks">
 
-    <!-- 01 · 카페룩 -->
-    <article class="look" data-category="cafe" aria-labelledby="look-cafe">
+    <!-- 01 · 출근룩 (미쏘 7종 겨울 출근길 풀 코디) -->
+    <article class="look" data-category="office" aria-labelledby="look-office">
       <div class="look__head">
         <span class="look__eyebrow">SHOP THE LOOK · 01</span>
+        <span class="look__cat">출근룩</span>
+      </div>
+      <h2 class="look__title" id="look-office"><span class="look__emoji" aria-hidden="true">🧥</span>미쏘 7종 겨울 출근길 풀 코디</h2>
+      <p class="look__deck">미쏘 차콜 롱코트 한 벌을 중심으로 블랙 터틀넥·와이드 슬랙스·앵클부츠·토트백·목걸이·손목시계까지 7종. 코트를 열고 닫을 때마다 터틀넥→슬랙스→부츠로 세로선이 이어져 다리가 길어 보여요.</p>
+      <p class="look__total">7종 세트 합계 208,350원 <span>2026-12-31 추적 관측가 단순 합</span></p>
+
+      <figure class="shot">
+        <img src="assets/mixxo_cover.jpg" width="720" height="900" alt="겨울 출근길, 차콜 롱코트에 블랙 터틀넥·와이드 슬랙스·앵클부츠를 입고 블랙 토트백을 든 유린의 전신 모습" loading="eager" fetchpriority="high" decoding="async">
+        <figcaption><span>01</span>COVER — 미쏘 차콜 롱코트 + 블랙 터틀넥 풀 코디</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/mixxo_detail_bag.jpg" width="720" height="900" alt="코트를 열어 입은 모습 — 블랙 립 터틀넥 위 실버 W 목걸이와 블랙 토트백, 블랙 와이드 슬랙스" loading="lazy" decoding="async">
+        <figcaption><span>02</span>DETAIL — 열어 입은 코트, W 목걸이 · 블랙 토트백</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/mixxo_detail_jewelry.jpg" width="720" height="900" alt="머리카락을 넘기며 손목의 와이어 써클 손목시계와 실버 W 목걸이를 보여주는 근접샷" loading="lazy" decoding="async">
+        <figcaption><span>03</span>DETAIL — W 목걸이 · 와이어 써클 손목시계</figcaption>
+      </figure>
+
+      <div class="items">
+        <h3 class="items__title">이 룩의 아이템 <span class="items__count">7</span></h3>
+        <a class="item" href="https://link.coupang.com/a/jVs8Skr6Jh" target="_blank" rel="noopener noreferrer nofollow" aria-label="미쏘 울블렌디드 테일러드 롱코트 Dark Gray 86,430원 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">01</span><span class="item__color">코트 · Dark Gray · 모 32% 블렌드</span></span>
+            <span class="item__name">미쏘 울블렌디드 테일러드 롱코트</span>
+            <span class="item__price">86,430원</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jVunXRR1xI" target="_blank" rel="noopener noreferrer nofollow" aria-label="캐럿 소프트 터치 립 터틀넥 티셔츠 블랙 7,480원 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">02</span><span class="item__color">이너 · 블랙</span></span>
+            <span class="item__name">캐럿 소프트 터치 립 터틀넥 티셔츠</span>
+            <span class="item__price">7,480원</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jVuwSwX7rE" target="_blank" rel="noopener noreferrer nofollow" aria-label="가비진 와이드 밴딩 슬랙스 블랙 17,880원 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">03</span><span class="item__color">하의 · 블랙</span></span>
+            <span class="item__name">가비진 와이드 밴딩 슬랙스</span>
+            <span class="item__price">17,880원</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jVuy9iKLpk" target="_blank" rel="noopener noreferrer nofollow" aria-label="단골언니 스판 모어댄 앵클부츠 5cm 스웨이드블랙 32,800원 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">04</span><span class="item__color">신발 · 스웨이드블랙 · 5cm 굽</span></span>
+            <span class="item__name">단골언니 스판 모어댄 앵클부츠 5cm</span>
+            <span class="item__price">32,800원</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jVuBlCAEQm" target="_blank" rel="noopener noreferrer nofollow" aria-label="맥끌라니 916카밀 토트앤 숄더백 블랙 45,860원 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">05</span><span class="item__color">가방 · 블랙 · 인조가죽 100%</span></span>
+            <span class="item__name">맥끌라니 916카밀 토트앤 숄더백</span>
+            <span class="item__price">45,860원</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jVuMMxETPE" target="_blank" rel="noopener noreferrer nofollow" aria-label="피어니스트 패션 W 목걸이 실버 9,000원 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">06</span><span class="item__color">목걸이 · 실버 톤 메탈</span></span>
+            <span class="item__name">피어니스트 패션 W 목걸이</span>
+            <span class="item__price">9,000원</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item" href="https://link.coupang.com/a/jVuFP3xMXY" target="_blank" rel="noopener noreferrer nofollow" aria-label="비아워게스트 와이어 써클 팔찌 손목시계 실버 톤 8,900원 — 쿠팡에서 보기 (새 창)">
+          <span class="item__info">
+            <span class="item__meta"><span class="item__code">07</span><span class="item__color">시계 · 실버 톤</span></span>
+            <span class="item__name">비아워게스트 와이어 써클 팔찌 손목시계</span>
+            <span class="item__price">8,900원</span>
+          </span>
+          <span class="item__btn">쿠팡 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+      <p class="look__note">가격·재고는 수시 변동됩니다. 쿠팡 파트너스 추적 관측가(2026-12-31) 기준. 코트는 울 100%가 아닌 모 32% 블렌드, 가방은 인조가죽 100%, 목걸이는 실버 톤 메탈입니다.</p>
+    </article>
+
+    <!-- 02 · 카페룩 -->
+    <article class="look" data-category="cafe" aria-labelledby="look-cafe">
+      <div class="look__head">
+        <span class="look__eyebrow">SHOP THE LOOK · 02</span>
         <span class="look__cat">카페룩</span>
       </div>
       <h2 class="look__title" id="look-cafe"><span class="look__emoji" aria-hidden="true">☁️</span>흐린 날 서울 카페룩</h2>
       <p class="look__deck">아이보리 크롭 뽀글이 후리스에 블랙 부츠컷 레깅스 — 흐린 서울, 창가 자리에서 완성하는 겨울 카페룩.</p>
 
       <figure class="shot">
-        <img src="assets/cafe_cover.jpg" width="720" height="900" alt="흐린 날 서울 카페 창가에서 아이스라떼를 든 아이보리 크롭 뽀글이 차림의 유린" loading="eager" fetchpriority="high" decoding="async">
+        <img src="assets/cafe_cover.jpg" width="720" height="900" alt="흐린 날 서울 카페 창가에서 아이스라떼를 든 아이보리 크롭 뽀글이 차림의 유린" loading="lazy" decoding="async">
         <figcaption><span>01</span>COVER — 창가 자리, 얼죽아</figcaption>
       </figure>
       <figure class="shot">
@@ -297,10 +395,10 @@
       <p class="look__note">가격·옵션·배송은 쿠팡 상품 페이지에서 확인하세요. 할인가는 수시 변동·조기 종료될 수 있어요.</p>
     </article>
 
-    <!-- 02 · 집순이 -->
+    <!-- 03 · 집순이 -->
     <article class="look" data-category="homecafe" aria-labelledby="look-homecafe">
       <div class="look__head">
-        <span class="look__eyebrow">SHOP THE LOOK · 02</span>
+        <span class="look__eyebrow">SHOP THE LOOK · 03</span>
         <span class="look__cat">집순이</span>
       </div>
       <h2 class="look__title" id="look-homecafe"><span class="look__emoji" aria-hidden="true">🌙</span>18평 거실 겨울 집순이 3종</h2>
@@ -342,10 +440,10 @@
       <p class="look__note">가격·옵션·배송은 쿠팡 상품 페이지에서 확인하세요. 할인가는 수시 변동·조기 종료될 수 있어요.</p>
     </article>
 
-    <!-- 03 · 홈트 -->
+    <!-- 04 · 홈트 -->
     <article class="look" data-category="homefit" aria-labelledby="look-homefit">
       <div class="look__head">
-        <span class="look__eyebrow">SHOP THE LOOK · 03</span>
+        <span class="look__eyebrow">SHOP THE LOOK · 04</span>
         <span class="look__cat">홈트</span>
       </div>
       <h2 class="look__title" id="look-homefit"><span class="look__emoji" aria-hidden="true">🧘‍♀️</span>집에서 입는 겨울 홈트 2종</h2>
@@ -380,10 +478,10 @@
       <p class="look__note">가격·옵션·배송은 쿠팡 상품 페이지에서 확인하세요. 할인가는 수시 변동·조기 종료될 수 있어요.</p>
     </article>
 
-    <!-- 04 · 가구 -->
+    <!-- 05 · 가구 -->
     <article class="look" data-category="furniture" aria-labelledby="look-furniture">
       <div class="look__head">
-        <span class="look__eyebrow">SHOP THE LOOK · 04</span>
+        <span class="look__eyebrow">SHOP THE LOOK · 05</span>
         <span class="look__cat">가구</span>
       </div>
       <h2 class="look__title" id="look-furniture"><span class="look__emoji" aria-hidden="true">🛋️</span>유린의 18평 쇼룸 가구 4종</h2>
