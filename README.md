@@ -140,5 +140,5 @@ python3 -m http.server 8000
 - 스크립트: `tmp/yurin_site/check_site_v2.py` (정적) · `tmp/yurin_site/render_local_3sets.py` (로컬 390×844·1280×900 Playwright)
 - **2026-12-31 3세트(15종) 추가 후**: 카드 8장, 탭 7개(390px 1줄·overflow 0), 외부 링크 33개, 이미지 21장
   - 로컬 렌더: 깨진 이미지 0 · 4xx 0 · 콘솔 에러 0 · 가로 넘침 0(390=390) · 탭 7개 top=10 단일 행
-  - 라이브 검증 스크린샷: `downloads/yurin_looks/v4_winter_3sets_1231/ev_lookbook_3sets_live.png` · `ev_lookbook_3sets_live_desktop.png` · `ev_lookbook_3sets_cards.png`
+  - 라이브 검증 스크린샷: `downloads/yurin_looks/v4_winter_3sets_1231/ev_lookbook_3sets_live.png` (모바일 390 첫 화면) · `ev_lookbook_3sets_live_desktop.png` (1280 데스크톱) · `ev_lookbook_3sets_card01.png`·`card02.png`·`card03.png` (카드 전체) · `ev_lookbook_3sets_items.png` · `ev_lookbook_3sets_live_report.json` (검증 수치)
 - 이전 이력: 2026-12-30 카드 4장 → 05 가구 추가 → 2026-12-31 04 출근룩(미쏘 7종) 추가 → 2026-12-31 01~03 겨울 3세트 추가
