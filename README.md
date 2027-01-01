@@ -162,5 +162,6 @@ python3 -m http.server 8000
 - 스크립트: `tmp/yurin_site/check_site_v3.py` (정적) · `tmp/yurin_site/render_local_ppl.py` (로컬 390×844 Playwright) · `tmp/yurin_site/render_live_ppl.py` (라이브 390×844)
 - **2027-01-01 홈뷰티 PPL 4종 추가 후**: 카드 12장, 탭 8개(390px 1줄 · overflow 0), 외부 링크 37개, 이미지 29장
   - 로컬 렌더: 깨진 이미지 0 · 4xx 0 · 콘솔 에러 0 · 가로 넘침 0(390=390) · 탭 8개 top=10 단일 행
-  - 라이브 검증 스크린샷: `downloads/yurin_looks/highticket_0101/ev_lookbook_ppl_live.png` (모바일 390 첫 화면) · `ev_lookbook_ppl_live_report.json` (검증 수치)
+  - **라이브(2027-01-01, `https://ishild21.github.io/yurin-lookbook/`) 390×844 모바일**: 이미지 29/29 정상(깨진 이미지 0 · 전부 720px 폭) · 4xx 0 · 요청 실패 0 · 콘솔 에러 0 · 가로 넘침 0(390=390) · 탭 8개 단일 행(top=10, 탭바 overflow 0) · 내부 코드(`AF6582979`·`lptag`·`ctag`) 노출 0 · `홈뷰티` 탭 → 카드 4장, `전체` → 12장 · 홈뷰티 4링크 `link.coupang.com` 일치(다이슨 `jWW3pA9GTc` · 드롱기 `jWW6iAv2g8` · 로보락 `jWW8Auq3We` · LG 프라엘 `jWXaXnWTgO`)
+  - 라이브 검증 스크린샷: `downloads/yurin_looks/highticket_0101/ev_lookbook_ppl_live.png` (모바일 390 첫 화면) · `ev_lookbook_ppl_live_tab_beauty.png` · `ev_lookbook_ppl_live_card01~04.png` · `ev_lookbook_ppl_live_report.json` (검증 수치)
 - 이전 이력: 2026-12-30 카드 4장 → 가구 추가 → 2026-12-31 01 출근룩(미쏘 7종) → 2026-12-31 01~03 겨울 3세트(15종) → 2027-01-01 01~04 홈뷰티 PPL 4종 추가(기존 8세트는 05~12)
